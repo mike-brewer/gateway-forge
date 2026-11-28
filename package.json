@@ -100,7 +100,7 @@
     "@codemirror/view": "^6.40.0",
     "@react-three/fiber": "^9.5.0",
     "@vitejs/plugin-react": "^5.1.2",
-    "concurrently": "^9.2.1",
+    "concurrently": "^9.2.5",
     "d3-force": "^3.0.0",
     "electron": "^40.0.0",
     "electron-builder": "^26.8.1",
