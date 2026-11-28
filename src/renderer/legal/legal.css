@@ -1,0 +1,62 @@
+/* Legal Viewer — minimal CSS, inline styles handle theming */
+
+.legal-body {
+  flex: 1;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.legal-body section {
+  margin-bottom: 1.6rem;
+}
+
+.legal-body section h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+  padding-bottom: 0.3rem;
+}
+
+.legal-body section h3 {
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin: 0.9rem 0 0.35rem;
+}
+
+.legal-body section p {
+  line-height: 1.65;
+  margin: 0 0 0.6rem;
+  font-size: 0.875rem;
+}
+
+.legal-body section ul {
+  line-height: 1.65;
+  margin: 0.3rem 0 0.8rem 1.3rem;
+  font-size: 0.875rem;
+}
+
+.legal-body section li {
+  margin-bottom: 0.25rem;
+}
+
+.legal-body section a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.legal-body section a:hover {
+  opacity: 0.75;
+}
+
+.legal-body table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  margin: 0.6rem 0;
+}
+
+.legal-body table th,
+.legal-body table td {
+  padding: 0.45rem 0.7rem;
+  text-align: left;
+}

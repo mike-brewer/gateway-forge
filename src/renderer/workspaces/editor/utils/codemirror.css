@@ -1,0 +1,63 @@
+
+
+.cm-editor {
+    background: inherit;
+    color: inherit;
+    outline: none;
+    font-size: inherit;
+}
+
+/* Markdown hiding styles */
+.cm-markdown-hidden {
+    display: none !important;
+    visibility: hidden !important;
+    width: 0 !important;
+    height: 0 !important;
+    position: absolute !important;
+    opacity: 0 !important;
+    font-size: 0 !important;
+}
+
+/* Unicode checkbox styling */
+.cm-checkbox-unicode {
+    color: inherit !important;
+    margin-right: 4px !important;
+    display: inline-block !important;
+    font-size: 1em !important;
+    line-height: 1 !important;
+}
+
+/* Enhanced markdown preview styles */
+.cm-line {
+    position: relative;
+}
+
+/* Style for emphasized text when markers are hidden */
+.cm-emphasis {
+    font-style: italic;
+}
+
+.cm-strong-emphasis {
+    font-weight: bold;
+}
+
+/* Smooth transitions for show/hide */
+.cm-markdown-hidden {
+    transition: opacity 0.15s ease-out;
+}
+
+/* Alternative styling when using indicators instead of complete hiding */
+.cm-markdown-indicator {
+    opacity: 0.3;
+    font-size: 0.8em;
+    color: var(--text-muted, #999);
+    transition: opacity 0.15s ease-out;
+}
+
+/* Ensure inline code maintains proper styling */
+.cm-inline-code {
+    background: rgba(128, 128, 128, 0.1);
+    padding: 0.1em 0.3em;
+    border-radius: 3px;
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+}

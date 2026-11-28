@@ -1,0 +1,796 @@
+{
+    "entity": "deployed_code",
+    "entities": "deployed_code",
+    "ability": "bolt",
+    "achievement": "trophy",
+    "skill": "star",
+    "action": "lightbulb",
+    "object": "deployed_code",
+    "objective": "nearby",
+
+    "box": "square",
+    "brush": "brush",
+    
+    "add_card": "add_box",
+
+    "break": "insert_page_break",
+    "divider": "horizontal_rule",
+    "focus": "center_focus_weak",
+
+    "web_embed": "iframe",
+    "from_landmass": "landscape",
+
+    "wifi_1": "wifi_1_bar",
+    "wifi_2": "wifi_2_bar",
+    "wifi_3": "wifi",
+    "wifi_connected": "android_cell_4_bar",
+    "wifi_offline": "android_wifi_3_bar_off",
+    "wifi_error": "android_wifi_3_bar_alert",
+
+
+    "scaled": "straighten",
+    "add_event": "calendar_add_on",
+    "season": "routine",
+    "invite": "add_moderator",
+    "cloud_alert": "cloud_alert",
+    "cloud_off": "cloud_off",
+    
+    "admin": "admin_panel_settings",
+    "log_out": "logout",
+    "sort": "sort_by_alpha",
+    
+    "metric": "editor_choice",
+
+    "coords": "location_searching",
+    "pan": "drag_pan",
+    "cursor": "arrow_selector_tool",
+
+    "continue": "keyboard_double_arrow_up",
+    "turn_left": "turn_left",
+    "turn_right": "turn_right",
+    "arrive": "flag",
+
+    "next": "next_plan",
+
+    "participant": "person",
+    "cladogram": "lan",
+
+    "solar_system": "orbit",
+    "galaxy": "storm",
+    "universe": "graph_3",
+
+    "shots": "stacks",
+    
+
+    "gallery": "browse",
+
+    "engine": "auto_awesome_motion",
+
+    "add_image": "add_photo_alternate",
+    "dice": "ifl",
+
+    
+
+
+    "bag": "money_bag",
+    "branch": "graph_1",
+    "collection": "data_array",
+    "dataset": "data_array",
+
+    "paste": "content_paste",
+
+    "sandbox": "design_services",
+
+    "pin": "keep",
+    "board": "dashboard",
+    "boards": "dashboard",
+
+    "module": "extension",
+    "modules": "extension",
+
+    "move": "drag_indicator",
+    "culture": "theater_comedy",
+
+    "badge": "badge",
+    "stop": "stop",
+
+    "locked": "lock",
+    "unlocked": "lock_open",
+
+
+    "3d": "3d",
+    "2d": "2d",
+
+    "undo": "undo",
+    "redo": "redo",
+
+    "port": "anchor",
+    "shapes": "shapes",
+    "lines": "draw",
+
+    "shot": "photo_camera",
+    "upload": "cloud_upload",
+    "link": "link",
+    "unlink": "link_off",
+    "add_file": "attach_file_add",
+    "remove_file": "link_off",
+    "era": "timelapse",
+    "import": "download",
+
+    "divider_square": "stat_0",
+    "divider_diamond": "hov",
+    
+    "comment": "comment",
+
+    "spellcheck": "spellcheck",
+    "write": "draw",
+    "shorten": "compress",
+    "expand": "expand",
+    "tone": "hdr_strong",
+
+    "subtract": "remove",
+
+    "prompt": "terminal",
+    "return": "subdirectory_arrow_right",
+
+    "project": "assignment",
+    "phase": "cadence",
+    "subtask": "task_alt",
+
+    "anchor": "anchor",
+    "markdown": "markdown",
+
+    "warning": "warning",
+
+    "video": "movie",
+    "clip": "play_circle",
+
+    "directions": "alt_route",
+
+    "play": "play_arrow",
+    "pause": "pause",
+
+    "account": "account_circle",
+
+
+
+    "data": "data_table",
+    "table": "data_table",
+
+    "add_column": "add_column_right",
+    "add_column_right": "add_column_right",
+    "add_column_left": "add_column_left",
+    "add_row": "add_row_below",
+    "add_row_above": "add_row_above",
+    "add_row_below": "add_row_below",
+
+    "bullet_arrow": "play_arrow",
+    "bullet_square": "square",
+    "bullet_circle": "circle",
+    "bullet_dash": "check_indeterminate_small",
+    "bullet_dot": "fiber_manual_record",
+    "bullet_arrow_double": "double_arrow",
+    "bullet_label": "label",
+
+    "double_up": "keyboard_double_arrow_up",
+    "double_left": "keyboard_double_arrow_left",
+    "double_right": "keyboard_double_arrow_right",
+    "double_down": "keyboard_double_arrow_down",
+
+    "right_arrow": "keyboard_arrow_right",
+
+    "arrow": "line_end_arrow",
+
+    "feature": "workspace_premium",
+    "features": "workspace_premium",
+
+    "grab": "pan_tool",
+    "select": "select",
+
+    "sensory": "hearing",
+    "header": "format_h1",
+
+    "array": "data_array",
+
+    "arithmetic": "calculate",
+    "logic": "join_inner",
+    "geometry": "square_foot",
+    "calculus": "functions",
+    "statistics": "percent",
+
+    "countdown": "alarm",
+    "stopwatch": "search_activity",
+    "interval": "timer_5",
+
+    "straight": "line_end_arrow_notch",
+    "curved": "conversion_path",
+
+    "update": "update",
+
+    "mention": "share",
+    
+    "header-h1": "format_h1",
+    "header-h2": "format_h2",
+    "header-h3": "format_h3",
+    "header-h4": "format_h4",
+    "header-h5": "format_h5",
+    "header-h6": "format_h6",
+
+    "list": "list",
+    "embed": "media_link",
+    "split": "splitscreen_right",
+
+    "annotate": "tooltip_2",
+
+    "day": "today",
+    "date": "today",
+    "duration": "timer",
+    "accounting": "attach_money",
+
+    "suggestion": "prompt_suggestion",
+
+    "procedural": "function",
+    "transparent": "format_color_reset",
+
+    "swap_vertical": "swap_vert",
+    "swap_horizontal": "swap_horiz",
+
+    "template": "developer_guide",
+
+    "restart": "restart_alt",
+    "recenter": "recenter",
+
+    "image_set": "add_photo_alternate",
+    "paths": "road",
+    "add_path": "add_road",
+    "timestamp_path": "polyline",
+
+    "group-by": "group_work",
+    "start": "line_start_diamond",
+    "end": "line_end_diamond",
+
+    "down_right": "keyboard_return",
+    "road": "road",
+    "bidirectional": "swap_horiz",
+
+    "right_up": "arrow_top_left",
+
+    "direct_up": "subdirectory_arrow_left",
+
+    "source": "line_end_diamond",
+    "target": "line_start_diamond",
+
+    "edit": "edit_square",
+
+    "controls": "tune",
+
+    "run": "send",
+    "filter": "filter_alt",
+    "filter_off": "filter_alt_off",
+    "contains": "folder",
+
+    "image": "image",
+    "gif": "animated_images",
+    "snippet": "text_snippet",
+
+
+    "relation": "conversion_path",
+    "relations": "conversion_path",
+
+    "version": "commit",
+
+    "attribute": "data_object",
+    "attributes": "data_object",
+    "json": "data_object",
+    "tag": "sell",
+    "tags": "sell",
+    "seed": "psychiatry",
+    "seeds": "psychiatry",
+
+    "verified": "verified",
+
+    "environment": "psychiatry",
+    "beach": "beach_access",
+    "mountain": "mountain_flag",
+    "river": "water",
+    "landmark": "bike_dock",
+    "desert": "heat",
+    "swamp": "",
+    "tundra": "ac_unit",
+    "canyon": "",
+    "valley": "landscape",
+    "lake": "",
+    "wasteland": "skull",
+    "ruins": "",
+
+    
+
+    "creature": "genetics",
+    "dna": "genetics",
+    "species": "genetics",
+    "monster": "skull",
+    "beast": "raven",
+    "animal": "raven",
+    "familiar": "owl",
+    "pet": "pets",
+    "spirit": "skull",
+    "alien": "",
+    "deamon": "",
+
+    "error": "error",
+
+    "document": "docs",
+    "chapter": "lab_profile",
+    "lore": "history_edu",
+    "manuscript": "auto_stories",
+    "journal": "book",
+    "letter": "mail",
+    "scroll": "contract",
+    "map": "map",
+
+    "economy": "payments",
+    "shop": "store",
+    "bank": "savings",
+    "market": "storefront",
+    "factory": "factory",
+
+    "cloud_upload": "cloud_upload",
+    "cloud_download": "cloud_download",
+
+    "conversation": "forum",
+    "conversations": "forum",
+    "new_conversation": "chat_add_on",
+
+    "send": "send",
+    "context": "globe_book",
+
+    "copy": "content_copy",
+    "duplicate": "content_copy",
+
+    "event": "event",
+    "events": "event",
+    "celebration": "celebration",
+    "festival": "festival",
+    "milestone": "trophy",
+    "plot_point": "scatter_plot",
+    "natural_disaster": "volcano",
+    "revolution": "swords",
+    "war": "mode_heat",
+
+    "institution": "account_balance",
+    "academy": "school",
+    "government": "gavel",
+    "military": "military_tech",
+    "syndicate": "groups",
+    "society": "groups",
+    "religion": "candle",
+    "corporation": "account_balance",
+    "union": "handshake",
+
+    "technology": "biotech",
+    "article": "article",
+
+    "item": "category",
+    "equipment": "handyman",
+    "artifact": "diamond",
+    "resource": "bolt",
+    "currency": "attach_money",
+    "key": "key",
+    "magical": "flare",
+    "tool": "build",
+    "consumable": "nutrition",
+    "armor": "shield",
+    "weapon": "swords",
+    "relic": "diamond",
+
+    "location": "location_on",
+    "capital": "things_to_do",
+    "city": "apartment",
+    "village": "holiday_village",
+    "town": "other_houses",
+    "region": "crop_free",
+    "regions": "crop_free",
+    "add_region": "screenshot_region",
+
+    "query": "database_search",
+    "circle": "circle",
+
+    "story": "book_2",
+    "book": "book_2",
+    "series": "collections_bookmark",
+    "act": "library_books",
+    "arc": "cadence",
+    "storyboard": "transition_chop",
+    "quest": "strategy",
+    "scene": "panorama",
+    "beat": "nearby",
+    "sequence": "auto_awesome_motion",
+
+    "structure": "foundation",
+    "castle": "castle",
+    "house": "cottage",
+    "laboratory": "biotech",
+    "library": "local_library",
+    "museum": "museum",
+    "church": "church",
+    "temple": "temple_buddhist",
+    "fortress": "fort",
+    "dungeon": "gate",
+    "mansion": "villa",
+
+    "transport": "airport_shuttle",
+    "car": "airport_shuttle",
+    "boat": "sailing",
+    "spaceship": "rocket",
+    "bike": "pedal_bike",
+    "motorcycle": "motorcycle",
+    "train": "train",
+
+    "recipe": "skillet",
+
+    "label": "label",
+    "label_2": "label_important",
+
+    "workspace": "workspaces",
+    "workspaces": "workspaces",
+
+    "crafting": "handyman",
+    "narrative": "history_edu",
+    
+    "exploration": "explore",
+    "progress": "trophy",
+
+    "network": "graph_6",
+    "nodes": "automation",
+    "timeline": "timeline",
+    "cartography": "map",
+
+    "editor": "edit_document",
+    "details": "database",
+    "campaign": "strategy",
+    "strategy": "strategy",
+    "automate": "graph_3",
+    "ai": "robot_2",
+    "analysis": "equalizer",
+    "graph": "monitoring",
+    "node": "flowsheet",
+
+    "load": "ios_share",
+
+    "add_character": "person_add",
+    "add_calendar": "calendar_add_on",
+
+    "folder": "folder",
+    "remove_folder": "folder_delete",
+
+    "paragraph": "format_paragraph",
+
+    "locations": "location_on",
+    "canvas": "shapes",
+
+    "swap": "swap_horiz",
+
+
+    "hidden": "visibility_off",
+    "visible": "visibility",
+
+    "month": "calendar_month",
+    "year": "123",
+
+    "font": "slab_serif",
+    "font_bold": "format_bold",
+    "font_italic": "format_italic",
+    "font_underline": "format_underlined",
+
+    "align_justify": "format_align_justify",
+    "align_left": "format_align_left",
+    "align_center": "format_align_center",
+    "align_right": "format_align_right",
+
+    "format_list_ordered": "format_list_numbered",
+    "format_list_unordered": "format_list_bulleted",
+    "format_indent": "format_indent_increase",
+    "format_outdent": "format_indent_decrease",
+    "indent": "arrow_menu_open",
+    "outdent": "arrow_menu_close",
+
+    "mask": "comedy_mask",
+
+    "add_link": "add_link",
+
+    "style": "style",
+
+    "format_clear": "format_clear",
+
+    "clear": "cancel",
+
+    "philosophy": "cognition",
+    "idea": "cognition",
+    "symbol": "token",
+    "plot": "scatter_plot",
+
+    "123": "looks_one",
+    "abc": "font_download",
+
+
+    "note": "note_alt",
+    "guide": "summarize",
+
+    "change": "change_circle",
+    "alignment": "avg_time",
+    "stats": "exposure_plus_1",
+
+
+    "history": "history_edu",
+    
+    "plugin": "electrical_services",
+    "plugins": "electrical_services",
+
+    "display": "display_settings",
+    "hide": "visibility_off",
+
+    "bookmark": "bookmark",
+    "bookmark_add": "bookmark_add",
+    "bookmark_remove": "bookmark_remove",
+    "star": "brightness_7",
+    "star_system": "orbit",
+    "star_half": "star_half",
+
+    "flag1": "personal_places",
+    "flag2": "flag_2",
+    "flag3": "tour",
+    "flag4": "flag_4",
+
+    "compass": "explore",
+    "explore": "explore",
+
+    "add_layer": "library_add",
+    "cloud": "cloud",
+
+    "world": "public",
+    "planet": "planet",
+    "add_location": "add_location_alt",
+    "pin_person": "person_pin_circle",
+    "pin_home": "home_pin",
+    "pin_check": "where_to_vote",
+    "pin_add": "add_location",
+    "pin_important": "fmd_bad",
+    "pin_question": "not_listed_location",
+    "pin_edit": "edit_location",
+
+    "zoom_in": "zoom_in",
+    "zoom_out": "zoom_out",
+
+    "diplomacy": "crowdsource",
+
+    "person": "person",
+    "character": "person",
+
+    "database": "database",
+
+    "origin": "line_start_circle",
+    "destination": "line_end_circle",
+    
+    "group": "group",
+    "groups": "groups",
+    "faction": "crown",
+    "guild": "stars",
+    "clan": "group",
+
+    "condition": "join",
+    "audio": "volume_up",
+    "asset": "attach_file",
+    "file": "attach_file",
+    "files": "attach_file",
+
+    "cloud_success": "cloud_done",
+    "success": "check",
+    "color": "colors",
+
+    "forest": "forest",
+    "rocket": "rocket",
+    "trophy": "emoji_events",
+
+    "migrate": "swap_horizontal_circle",
+
+    "add_folder": "create_new_folder",
+
+    "minimize": "collapse_content",
+    "maximize": "expand_content",
+
+    "question": "question_mark",
+
+    "calendar": "calendar_month",
+    "add_month": "calendar_add_on",
+
+    "hub": "hub",
+
+    "alert": "error",
+
+    "solar": "brightness_7",
+    "lunar": "bedtime",
+    "lunisolar": "routine",
+    "clockwork": "schedule",
+    "stellar": "stars_2",
+    "magic": "flare",
+
+    "cycle": "cycle",
+    "sun": "brightness_7",
+    "holiday": "featured_seasonal_and_gifts",
+
+    "orbit": "orbit",
+
+    "ability_scores": "military_tech",
+    "background": "history_edu",
+    "skills": "editor_choice",
+    "inventory": "money_bag",
+    "class": "token",
+    "race": "genetics",
+
+    "home": "home",
+
+    "villa": "villa",
+
+    "building": "domain",
+    
+    "organization": "communities",
+    "business": "store",
+    "store": "store",
+    "kingdom": "crown",
+    "empire": "crown",
+    "alliance": "handshake",
+    "ally": "editor_choice",
+
+    "law": "gavel",
+
+    "combat": "swords",
+    "battle": "swords",
+    "medal": "military_tech",
+
+    "shield": "shield",
+    "shield_check": "verified_user",
+    "shield_search": "policy",
+    "shield_plus": "health_and_safety",
+    "shield_star": "local_police",
+    "shield_info": "privacy_tip",
+    "shield_important": "gpp_maybe",
+    "shield_close": "gpp_bad",
+    "shield_clock": "safety_check",
+    "shield_heart": "shield_with_heart",
+    "shield_lock": "encrypted",
+    "shield_lock2": "shield_lock",
+    "shield_moon": "shield_moon",
+    "shield_person": "shield_person",
+    "shield_loading": "arming_countdown",
+    "shield_question": "shield_question",
+    "remove_shield": "remove_moderator",
+
+    "remove": "remove",
+    "dash": "remove",
+    "rotate": "screen_rotation_alt",
+    "bullet_star": "star",
+
+    "diamond": "stat_0",
+
+    "return_right": "keyboard_return",
+
+
+    "search": "search",
+    "shuffle": "shuffle",
+
+    "time": "schedule",
+    "time_off": "timer_off",
+
+    "camp": "camping",
+    "campsite": "camping",
+
+    "add_document": "note_add",
+
+    "leap": "exposure_plus_1",
+    "no_leap": "exposure_neg_1",
+
+    "arrow_right": "east",
+    "arrow_left": "west",
+    "arrow_up": "north",
+    "arrow_down": "south",
+
+    "token": "token",
+    "save": "save",
+    "check": "check",
+
+
+    "server": "bigtop_updates",
+    "week": "date_range",
+
+    "moon": "bedtime",
+    
+
+
+    "left": "keyboard_arrow_left",
+    "right": "keyboard_arrow_right",
+    "up": "keyboard_arrow_up",
+    "down": "keyboard_arrow_down",
+
+    "cancel": "cancel",
+    "close": "close",
+    "go_back": "undo",
+    "cloud_sync": "cloud_sync",
+    "download": "download",
+
+    "delete": "delete",
+    "add": "add",
+    "create": "add_circle",
+
+    "toggle_on": "toggle_on",
+    "toggle_off": "toggle_off",
+    "refresh": "refresh",
+    "block": "block",
+    "sync": "directory_sync",
+
+    "link_right": "subdirectory_arrow_right",
+
+    "convert": "modeling",
+
+    "layers": "stacks",
+
+    "open": "open_in_new",
+    "radio_on": "radio_button_checked",
+    "radio_off": "radio_button_unchecked",
+
+    "checked": "select_check_box",
+    "unchecked": "check_box_outline_blank",
+
+    "task": "checklist",
+    "tasks": "checklist",
+    "priority": "pin",
+
+    
+
+    "due": "alarm",
+    "stamp": "approval",
+    "stamps": "approval",
+
+    "priority_critical": "looks_one",
+    "priority_important": "looks_two",
+    "priority_low": "looks_3",
+
+    "priority_1": "looks_one",
+    "priority_2": "looks_two",
+    "priority_3": "looks_3",
+
+    "export": "publish",
+
+    "text": "text_fields",
+    "labels": "text_fields",
+    "add_text": "insert_text",
+    "add_label": "insert_text",
+    "number": "tag",
+    "function": "function",
+    "reference": "deployed_code",
+
+    "nofill": "format_color_reset",
+
+    "text_box": "format_shapes",
+    "shape": "shapes",
+    "line": "line_start",
+
+    "options": "more_horiz",
+    "settings": "settings",
+
+    "loader_10": "clock_loader_10",
+    "loader_20": "clock_loader_20",
+    "loader_40": "clock_loader_40",
+    "loader_60": "clock_loader_60",
+    "loader_80": "clock_loader_80",
+    "loader_90": "clock_loader_90",
+
+    "info": "info",
+
+    "logout": "logout",
+    "login": "login",
+
+    "theme": "palette",
+    "measure": "straighten",
+
+    "restore": "settings_backup_restore"
+}

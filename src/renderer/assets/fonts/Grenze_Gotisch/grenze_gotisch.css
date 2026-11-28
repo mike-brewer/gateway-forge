@@ -1,0 +1,14 @@
+@font-face {
+    font-family: 'Grenze Gotisch';
+    src: url('./GrenzeGotisch-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: 'Grenze Gotisch';
+    src: url('./GrenzeGotisch-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
