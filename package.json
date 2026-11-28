@@ -102,7 +102,7 @@
     "@vitejs/plugin-react": "^5.1.2",
     "concurrently": "^9.2.1",
     "d3-force": "^3.0.0",
-    "electron": "^40.0.0",
+    "electron": "^42.11.16",
     "electron-builder": "^26.8.1",
     "electron-rebuild": "^3.2.9",
     "material-symbols": "^0.40.2",
