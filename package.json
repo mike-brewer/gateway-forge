@@ -81,7 +81,7 @@
     "better-sqlite3": "^12.6.2",
     "cheerio": "^1.2.0",
     "docx": "^9.6.1",
-    "dompurify": "^3.4.7",
+    "dompurify": "^3.4.17",
     "framer-motion": "^14.14.0",
     "mammoth": "^1.11.0",
     "markdown-it": "^14.1.1",
