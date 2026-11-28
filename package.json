@@ -84,7 +84,7 @@
     "dompurify": "^3.4.7",
     "framer-motion": "^14.14.0",
     "mammoth": "^1.11.0",
-    "markdown-it": "^14.1.1",
+    "markdown-it": "^14.3.3",
     "react-globe.gl": "^2.37.1",
     "sharp": "^0.34.5",
     "three-slippy-map-globe": "^1.0.6",
