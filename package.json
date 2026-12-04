@@ -20,6 +20,7 @@
     "postinstall": "electron-rebuild -f -w better-sqlite3"
   },
   "build": {
+    "artifactName": "${productName}-${version}-${os}-${arch}.${ext}",
     "appId": "com.gatewayforge.GatewayForge",
     "productName": "GatewayForge",
     "directories": {
