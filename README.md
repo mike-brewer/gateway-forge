@@ -2,6 +2,10 @@
 
 Gateway Forge is a local-first worldbuilding app designed to run offline without authentication, cloud sync, or server dependencies.
 
+## Download
+
+Download installers and prebuilt packages for Windows, macOS, and Linux from the [GitHub Releases page](https://github.com/mike-brewer/gateway-forge/releases).
+
 ## Current architecture
 
 - Offline/local project workflow
@@ -17,15 +21,10 @@ Gateway Forge is a local-first worldbuilding app designed to run offline without
 ## Development
 
 ```bash
-npm ci
+npm install
 npm run dev
 ```
 
-## Build
-
-```bash
-npm run build:renderer
-```
 
 ## Repository docs
 
