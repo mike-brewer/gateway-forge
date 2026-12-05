@@ -1,0 +1,74 @@
+
+name: Discord Release Announcement
+
+on:
+  release:
+    types: [published]
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Send Discord announcement
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_RELEASE_WEBHOOK_URL }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+          RELEASE_NAME: ${{ github.event.release.name }}
+          RELEASE_URL: ${{ github.event.release.html_url }}
+          RELEASE_BODY: ${{ github.event.release.body }}
+          EVENT_NAME: ${{ github.event_name }}
+
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            RELEASE_TAG="Test"
+            RELEASE_NAME="Webhook Test"
+            RELEASE_URL="https://github.com/${GITHUB_REPOSITORY}/releases/latest"
+            RELEASE_BODY="The Gateway Forge release webhook is working!"
+          fi
+
+          jq -n \
+            --arg tag "$RELEASE_TAG" \
+            --arg name "$RELEASE_NAME" \
+            --arg url "$RELEASE_URL" \
+            --arg body "$RELEASE_BODY" \
+            '{
+              allowed_mentions: {
+                parse: []
+              },
+              embeds: [
+                {
+                  title: ("Gateway Forge | " + $name),
+                  url: $url,
+                  description: (
+                    if $body == "" then
+                      "A new version is available!"
+                    else
+                      $body[0:3800]
+                    end
+                  ),
+                  color: 5763719,
+                  fields: [
+                    {
+                      name: "Version",
+                      value: $tag,
+                      inline: true
+                    },
+                    {
+                      name: "Downloads",
+                      value: ("[Download Gateway Forge](" + $url + ")")
+                    }
+                  ],
+                  footer: {
+                    text: "Gateway Forge | Official Releases"
+                  }
+                }
+              ]
+            }' | curl --fail-with-body -sS \
+              -H "Content-Type: application/json" \
+              -d @- "$DISCORD_WEBHOOK_URL"
